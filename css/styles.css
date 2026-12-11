@@ -2151,6 +2151,7 @@ h2 {
   gap: clamp(32px, 6vw, 80px);
   align-items: center;
 }
+.svc-teaser h2 { margin-bottom: 22px; }
 .svc-teaser p { color: var(--ink-soft); font-size: 1.08rem; margin-bottom: 26px; }
 .svc-teaser .cs-outcomes { margin-top: 0; }
 
